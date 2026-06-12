@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section caption="General" section_id="17ba15b71d234201a25cdbe4a68aca2a" sys_domain="global" table="x_1877512_librar_0_book_request" view="Default view">
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.begin_split</element>
+      <position>0</position>
+      <sys_id>418b4a0070854518beeb072aa00a977d</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type>.begin_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>number</element>
+      <position>1</position>
+      <sys_id>17d1a13a04e444e8bc2b0a76f6b541f5</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>book_title</element>
+      <position>2</position>
+      <sys_id>0de110dacabc465cb40da5d6867ce936</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>author</element>
+      <position>3</position>
+      <sys_id>20228d2f113340a6a2fec55330c5bf35</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.split</element>
+      <position>4</position>
+      <sys_id>b597232515c0403ca0d001845922ef81</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type>.split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>requester</element>
+      <position>5</position>
+      <sys_id>cf6ab36ac9c245c2a00e9e8b0a3d99d0</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>issue_date</element>
+      <position>6</position>
+      <sys_id>8a9a976088b44dfba11b3668440722a7</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>return_date</element>
+      <position>7</position>
+      <sys_id>22e4166b02954d609bf6ea133a065917</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.end_split</element>
+      <position>8</position>
+      <sys_id>8e24070eed7a4cc8a8418ad2090e97c3</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type>.end_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>status</element>
+      <position>9</position>
+      <sys_id>8f9da9b51a704727b551662dd818e417</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1877512_librar_0_book_request" sys_domain="global" view="Default view">17ba15b71d234201a25cdbe4a68aca2a</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE">
+      <caption>General</caption>
+      <header>false</header>
+      <name>x_1877512_librar_0_book_request</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>17ba15b71d234201a25cdbe4a68aca2a</sys_id>
+      <sys_scope display_value="x_1877512_librar_0">0cd8132fc3994390ad145f73e40131f5</sys_scope>
+      <sys_user/>
+      <title>false</title>
+      <view_name/>
+      <view>Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>

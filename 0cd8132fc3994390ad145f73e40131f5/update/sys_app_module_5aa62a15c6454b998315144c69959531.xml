@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>5aa62a15c6454b998315144c69959531</sys_id>
+    <sys_scope display_value="x_1877512_librar_0">0cd8132fc3994390ad145f73e40131f5</sys_scope>
+    <sys_update_name>sys_app_module_5aa62a15c6454b998315144c69959531</sys_update_name>
+    <active>true</active>
+    <application>edd52bf608644dd7867d8f5c92d01cc3</application>
+    <hint>Create a new library book request</hint>
+    <link_type>NEW</link_type>
+    <name>x_1877512_librar_0_book_request</name>
+    <order>200</order>
+    <title>New Request</title>
+  </sys_app_module>
+</record_update>

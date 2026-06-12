@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
+  <sys_script_client action="INSERT_OR_UPDATE">
+    <sys_id>1c0359b34a0e471aae7937bb93ef789f</sys_id>
+    <sys_scope display_value="x_1877512_librar_0">0cd8132fc3994390ad145f73e40131f5</sys_scope>
+    <sys_update_name>sys_script_client_1c0359b34a0e471aae7937bb93ef789f</sys_update_name>
+    <active>true</active>
+    <applies_extended>false</applies_extended>
+    <description>Validates that the Issue Date is not in the past when submitting a book request</description>
+    <field/>
+    <global>true</global>
+    <isolate_script>false</isolate_script>
+    <messages/>
+    <name>Validate Issue Date</name>
+    <script><![CDATA[function onSubmit() {
+    var issueDate = g_form.getValue('issue_date');
+
+    if (!issueDate) {
+        return true;
+    }
+
+    var today = new GlideDate();
+    var todayStr = today.getByFormat('yyyy-MM-dd');
+
+    if (issueDate < todayStr) {
+        g_form.addErrorMessage('Issue Date cannot be in the past. Please select today or a future date.');
+        return false;
+    }
+
+    return true;
+}
+]]></script>
+    <table>x_1877512_librar_0_book_request</table>
+    <type>onSubmit</type>
+    <ui_type>10</ui_type>
+    <view/>
+  </sys_script_client>
+</record_update>
