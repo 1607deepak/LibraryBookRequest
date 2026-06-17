@@ -50,7 +50,7 @@
     <order>100</order>
     <push_message_only>false</push_message_only>
     <recipient_fields/>
-    <recipient_groups/>
+    <recipient_groups>fbf344c9ee7b41c0926e7883ad4f2498</recipient_groups>
     <recipient_users/>
     <reply_to/>
     <send_self>true</send_self>
