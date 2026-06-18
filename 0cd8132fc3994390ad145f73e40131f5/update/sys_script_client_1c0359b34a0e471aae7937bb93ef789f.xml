@@ -1,17 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
-  <sys_script_client action="INSERT_OR_UPDATE">
-    <sys_id>1c0359b34a0e471aae7937bb93ef789f</sys_id>
-    <sys_scope display_value="x_1877512_librar_0">0cd8132fc3994390ad145f73e40131f5</sys_scope>
-    <sys_update_name>sys_script_client_1c0359b34a0e471aae7937bb93ef789f</sys_update_name>
-    <active>true</active>
-    <applies_extended>false</applies_extended>
-    <description>Validates that the Issue Date is not in the past when submitting a book request</description>
-    <field/>
-    <global>true</global>
-    <isolate_script>false</isolate_script>
-    <messages/>
-    <name>Validate Issue Date</name>
-    <script><![CDATA[function onSubmit() {
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Validates that the Issue Date is not in the past when submitting a book request</description>
+        <field/>
+        <global>true</global>
+        <isolate_script>false</isolate_script>
+        <messages/>
+        <name>Validate Issue Date</name>
+        <order/>
+        <script><![CDATA[function onSubmit() {
     var issueDate = g_form.getValue('issue_date');
 
     if (!issueDate) {
@@ -32,9 +31,24 @@
     return true;
 }
 ]]></script>
-    <table>x_1877512_librar_0_book_request</table>
-    <type>onSubmit</type>
-    <ui_type>10</ui_type>
-    <view/>
-  </sys_script_client>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-12 05:19:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1c0359b34a0e471aae7937bb93ef789f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Validate Issue Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Library Book Request" source="x_1877512_librar_0">0cd8132fc3994390ad145f73e40131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Library Book Request">0cd8132fc3994390ad145f73e40131f5</sys_scope>
+        <sys_update_name>sys_script_client_1c0359b34a0e471aae7937bb93ef789f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-12 05:19:34</sys_updated_on>
+        <table>x_1877512_librar_0_book_request</table>
+        <type>onSubmit</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
 </record_update>

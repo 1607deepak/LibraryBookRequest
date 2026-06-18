@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f54803cd4ad0407fb0e7173b6c8e4ca1" label="Library Book Request" name="x_1877512_librar_0_book_request" type="collection">
+        <element label="Issue Date" mandatory="true" max_length="40" name="issue_date" type="glide_date"/>
+        <element label="Return Date" max_length="40" name="return_date" type="glide_date"/>
+        <element default="javascript:global.getNextObjNumberPadded();" display="true" label="Request Number" max_length="40" name="number" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element label="Requester" mandatory="true" max_length="32" name="requester" reference="sys_user" type="reference"/>
+        <element choice="1" default="pending" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Issued" sequence="1" value="issued"/>
+                <element inactive_on_update="false" label="Returned" sequence="2" value="returned"/>
+            </choice>
+        </element>
+        <element label="Author" max_length="150" name="author" type="string"/>
+        <element label="Book Title" mandatory="true" max_length="200" name="book_title" type="string"/>
+        <index name="index">
+            <element name="requester"/>
+        </index>
+    </element>
+</database>
